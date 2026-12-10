@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Gupta | MBA Finance &amp; Business Analysis Portfolio</title>
+<meta name="description" content="Portfolio of Prince Gupta: MBA Finance candidate at Lovely Professional University with experience in insurance advisory and financial operations, and two peer-reviewed publications.">
+<meta name="theme-color" content="#0b1315">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prince Gupta | MBA Finance &amp; Business Analysis Portfolio">
+<meta property="og:description" content="MBA Finance candidate, financial analysis, cost-of-capital research and client advisory.">
+
+<!-- Applies the saved (or system) theme before first paint so the page never flashes. -->
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    var t = localStorage.getItem('pg-theme');
+    if (t !== 'light' && t !== 'dark') {
+      t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    d.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ---------- Tokens ---------- */
+:root {
+  --bg: #0b1315;
+  --bg-2: #101b1e;
+  --surface: #121f23;
+  --surface-2: #182a2f;
+  --line: rgba(190, 225, 220, .13);
+  --rule: rgba(95, 211, 176, .55);
+  --text: #e7f0ee;
+  --muted: #93a9a8;
+  --accent: #5fd3b0;
+  --accent-ink: #06251c;
+  --amber: #f0b85a;
+  --fx: 95, 211, 176;
+  --glow-a: rgba(95, 211, 176, .10);
+  --glow-b: rgba(240, 184, 90, .06);
+  --font-display: 'IBM Plex Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --nav-h: 68px;
+}
+:root[data-theme="light"] {
+  --bg: #f2f6f4;
+  --bg-2: #e8efeb;
+  --surface: #ffffff;
+  --surface-2: #eef4f1;
+  --line: rgba(15, 40, 35, .14);
+  --rule: rgba(10, 117, 86, .6);
+  --text: #0f201c;
+  --muted: #4b625d;
+  --accent: #0a7556;
+  --accent-ink: #ffffff;
+  --amber: #96590a;
+  --fx: 10, 117, 86;
+  --glow-a: rgba(10, 117, 86, .08);
+  --glow-b: rgba(150, 89, 10, .05);
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 520px at 92% -4%, var(--glow-a), transparent 62%),
+    radial-gradient(760px 520px at -8% 38%, var(--glow-b), transparent 62%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--accent); }
+h1, h2, h3, p, ul { margin-top: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.container { width: min(1120px, calc(100% - 32px)); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 16px; top: -60px; z-index: 100; background: var(--accent); color: var(--accent-ink); padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+
+#fx { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+main, footer { position: relative; z-index: 1; }
+
+/* ---------- Navigation ---------- */
+.nav {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  background: var(--bg-2);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner { display: flex; align-items: center; gap: 16px; height: var(--nav-h); }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-family: var(--font-body); font-weight: 600; font-size: .82rem; }
+.menu { display: flex; gap: 2px; margin-left: auto; }
+.menu a { padding: 8px 12px; border-radius: 8px; color: var(--muted); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s, background .2s; }
+.menu a:hover { color: var(--text); background: var(--surface-2); }
+.menu a.active { color: var(--accent); background: var(--surface-2); }
+.nav-tools { display: flex; align-items: center; gap: 8px; }
+.tool, .icon-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  border-radius: 8px; height: 36px; cursor: pointer; font: 500 .82rem var(--font-body);
+  transition: border-color .2s;
+}
+.tool { padding: 0 12px; gap: 6px; }
+.icon-btn { width: 36px; font-size: 1rem; }
+.tool:hover, .icon-btn:hover { border-color: var(--accent); }
+.tool[aria-pressed="true"] { border-color: var(--rule); }
+.tool .short { display: none; }
+.burger { display: none; flex-direction: column; gap: 4px; }
+.burger span { width: 16px; height: 2px; background: currentColor; border-radius: 2px; }
+
+/* ---------- Buttons & tags ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 20px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  text-decoration: none; font-weight: 600; font-size: .95rem; cursor: pointer; font-family: var(--font-body);
+  transition: transform .2s, border-color .2s;
+}
+.btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.btn.ghost { background: transparent; }
+.btn.small { padding: 8px 14px; font-size: .85rem; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 14px 0 0; list-style: none; }
+.tags li { font-size: .8rem; padding: 3px 10px; border-radius: 6px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 6px; font-size: .8rem; font-weight: 600; background: var(--surface-2); color: var(--accent); border: 1px solid var(--line); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- Hero ---------- */
+.hero { padding: calc(var(--nav-h) + 72px) 0 40px; }
+.hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 56px; align-items: center; }
+.role-line { color: var(--accent); font-weight: 500; margin: 0 0 14px; }
+.name { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 18px; }
+.tagline { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.25rem, 2.4vw, 1.75rem); line-height: 1.35; max-width: 30ch; margin: 0 0 16px; }
+.focus { color: var(--amber); font-weight: 500; margin: 0 0 18px; }
+.intro { color: var(--muted); max-width: 62ch; margin-bottom: 28px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-copy > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+.hero-copy > :nth-child(2) { animation-delay: .06s; }
+.hero-copy > :nth-child(3) { animation-delay: .12s; }
+.hero-copy > :nth-child(4) { animation-delay: .18s; }
+.hero-copy > :nth-child(5) { animation-delay: .24s; }
+.hero-copy > :nth-child(6) { animation-delay: .30s; }
+.ledger { animation: rise .8s .35s cubic-bezier(.2, .7, .2, 1) both; }
+
+/* Profile ledger */
+.ledger { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.ledger-head { display: flex; align-items: center; gap: 14px; padding: 18px 20px; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.avatar { position: relative; flex: none; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--bg); border: 2px solid var(--accent); font-family: var(--font-display); font-weight: 600; color: var(--accent); }
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ledger-title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; line-height: 1.3; }
+.ledger-sub { margin: 0; color: var(--muted); font-size: .85rem; }
+.ledger table { width: 100%; border-collapse: collapse; }
+.ledger th { padding: 10px 20px; text-align: left; font-weight: 500; font-size: .82rem; color: var(--muted); border-bottom: 1px solid var(--line); }
+.ledger td { padding: 14px 20px; border-bottom: 1px dotted var(--line); }
+.ledger th:last-child, .ledger td:last-child { text-align: right; }
+.ledger tbody td:last-child { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.2; color: var(--amber); font-variant-numeric: tabular-nums; }
+.ledger tfoot td { padding: 16px 20px; font-weight: 600; border-top: 1px solid var(--rule); border-bottom: 4px double var(--rule); }
+.ledger tfoot td:last-child { color: var(--text); font-size: .95rem; }
+
+/* ---------- Sections ---------- */
+.section { padding: 88px 0; scroll-margin-top: var(--nav-h); }
+.sec-head { margin-bottom: 40px; }
+.sec-head h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; letter-spacing: -.01em; margin: 0 0 12px; padding-bottom: 14px; border-bottom: 4px double var(--rule); }
+.sec-sub { color: var(--muted); max-width: 64ch; margin: 0; }
+h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.3; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; transition: border-color .25s, transform .25s; }
+.card:hover { border-color: var(--rule); }
+button.card { font: inherit; color: inherit; text-align: left; cursor: pointer; width: 100%; }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
+.about-grid p { color: var(--muted); }
+.about-grid p:first-child { color: var(--text); }
+.pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.pillar { padding: 20px; }
+.pillar h3 { font-size: 1.02rem; margin: 0 0 6px; }
+.pillar p { font-size: .9rem; color: var(--muted); margin: 0; }
+.sub-title { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; margin: 64px 0 6px; }
+.sub-lead { color: var(--muted); margin-bottom: 24px; }
+
+/* Timeline */
+.timeline { position: relative; display: grid; gap: 18px; padding-left: 30px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--rule), transparent); }
+.t-item { position: relative; }
+.t-item::before { content: ""; position: absolute; left: -30px; top: 28px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.t-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; margin-bottom: 4px; }
+.t-head h3 { font-size: 1.2rem; margin: 0; }
+.t-date { color: var(--amber); font-weight: 500; font-size: .92rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-org { color: var(--muted); margin: 0 0 10px; }
+.t-item ul.points { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
+.t-item ul.points li { margin-bottom: 6px; }
+.t-item ul.points li::marker { color: var(--accent); }
+.edu-score { display: inline-flex; gap: 10px; align-items: center; margin-top: 8px; }
+
+/* Skills */
+.skills { display: grid; gap: 10px; }
+.skill { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.skill[open] { border-color: var(--rule); }
+.skill summary { display: flex; align-items: baseline; padding: 18px 20px; cursor: pointer; list-style: none; font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; }
+.skill summary::-webkit-details-marker { display: none; }
+.lead { flex: 1; margin: 0 14px; border-bottom: 2px dotted var(--line); }
+.s-count { color: var(--amber); font-size: 1rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chev { width: 9px; height: 9px; margin-left: 16px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .2s; }
+.skill[open] .chev { transform: rotate(-135deg); }
+.s-body { padding: 0 20px 20px; }
+.s-body p { color: var(--muted); margin: 0; }
+
+/* Projects */
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.project { display: flex; flex-direction: column; }
+.p-top { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; margin-bottom: 18px; }
+.p-top .badge { background: transparent; }
+.p-metric { font-family: var(--font-display); font-weight: 600; font-size: 1.9rem; line-height: 1.15; color: var(--amber); margin: 10px 0 2px; }
+.p-label { color: var(--muted); font-size: .9rem; margin: 0; }
+.project h3 { font-size: 1.2rem; margin: 0 0 4px; }
+.p-meta { color: var(--muted); font-size: .9rem; margin: 0 0 12px; }
+.project ul.points { margin: 0; padding-left: 20px; color: var(--muted); }
+.project ul.points li { margin-bottom: 6px; }
+.project ul.points li::marker { color: var(--accent); }
+.project .tags { margin-top: auto; padding-top: 14px; }
+
+/* Publications */
+.pubs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.pub { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.cert-thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: var(--surface-2); cursor: zoom-in; overflow: hidden; }
+.cert-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .4s; }
+.cert-thumb:hover img { transform: scale(1.03); }
+.cert-thumb.is-missing { display: grid; place-items: center; cursor: pointer; }
+.cert-thumb.is-missing::after { content: "Certificate preview"; color: var(--muted); font-size: .9rem; }
+.pub-body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.pub-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 12px; margin-bottom: 10px; }
+.pub h3 { font-size: 1.2rem; margin: 0 0 8px; }
+.by { color: var(--accent); font-weight: 500; font-size: .92rem; margin: 0 0 10px; }
+.abs { color: var(--muted); font-size: .95rem; }
+.abs strong { color: var(--text); font-weight: 600; }
+.pub-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 4px 0 18px; padding: 0; list-style: none; font-size: .85rem; color: var(--muted); }
+.pub-meta b { color: var(--text); font-weight: 500; }
+.pub .btn { align-self: flex-start; margin-top: auto; }
+
+/* Achievements */
+.ach-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.ach h3 { font-size: 1.05rem; margin: 0 0 6px; }
+.ach p { color: var(--muted); font-size: .93rem; margin: 0 0 10px; }
+.ach .t-date { font-size: .85rem; }
+
+/* Certificates */
+.gallery-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin: 64px 0 20px; }
+.gallery-head h3 { font-size: 1.5rem; margin: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--muted); padding: 7px 14px; border-radius: 6px; font: 500 .85rem var(--font-body); cursor: pointer; transition: border-color .2s, color .2s; }
+.chip:hover { border-color: var(--accent); color: var(--text); }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.certs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.cert { display: flex; flex-direction: column; gap: 6px; padding: 20px; }
+.cert .issuer { color: var(--accent); font-weight: 500; font-size: .85rem; }
+.cert h4 { font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; line-height: 1.35; margin: 0; }
+.cert .c-date { color: var(--amber); font-size: .85rem; font-variant-numeric: tabular-nums; margin-top: auto; padding-top: 6px; }
+.cert .c-meta { color: var(--muted); font-size: .82rem; }
+
+/* Modal */
+dialog.modal { width: min(720px, calc(100% - 32px)); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .65); overflow: auto; }
+dialog.modal::backdrop { background: rgba(4, 9, 11, .72); backdrop-filter: blur(4px); }
+.modal-close { position: absolute; top: 12px; right: 12px; z-index: 2; width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 1.2rem; cursor: pointer; }
+.modal-close:hover { border-color: var(--accent); }
+.modal-img { background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.modal-img img { width: 100%; height: auto; }
+.modal-img .placeholder { padding: 48px 20px; text-align: center; color: var(--muted); }
+.modal-body { padding: 24px 28px 28px; }
+.modal-body h3 { font-size: 1.35rem; margin: 4px 0 8px; padding-right: 40px; }
+.modal-body p { margin: 0 0 4px; color: var(--muted); }
+.modal-body .m-issuer { color: var(--accent); font-weight: 500; }
+.modal-body .m-date { color: var(--amber); font-variant-numeric: tabular-nums; }
+
+/* Contact */
+.contact { padding: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.contact h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.15; margin: 0 0 12px; padding-bottom: 14px; border-bottom: 4px double var(--rule); }
+.contact > p { color: var(--muted); max-width: 60ch; }
+.links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 28px; }
+.link-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-2); color: var(--text); text-decoration: none; transition: border-color .2s; }
+.link-card:hover { border-color: var(--accent); }
+.link-card svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.link-card small { display: block; color: var(--muted); font-size: .8rem; }
+.link-card span { overflow-wrap: anywhere; font-weight: 500; }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; }
+.foot a { color: var(--muted); }
+.foot strong { color: var(--text); font-weight: 600; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1060px) {
+  .burger { display: inline-flex; }
+  .menu { display: none; position: absolute; top: var(--nav-h); left: 0; right: 0; flex-direction: column; gap: 2px; padding: 12px 16px 16px; background: var(--bg-2); border-bottom: 1px solid var(--line); }
+  .menu.open { display: flex; }
+  .menu a { padding: 12px 14px; }
+  .nav-tools { margin-left: auto; }
+}
+@media (max-width: 900px) {
+  .hero { padding-top: calc(var(--nav-h) + 48px); }
+  .hero-grid, .about-grid, .projects, .pubs, .ach-grid { grid-template-columns: 1fr; }
+  .hero-grid { gap: 40px; }
+  .certs { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .section { padding: 68px 0; }
+  .tool .full { display: none; }
+  .tool .short { display: inline; }
+  .brand-name { display: none; }
+  .pillars, .certs, .links { grid-template-columns: 1fr; }
+  .contact { padding: 28px 20px; }
+  .modal-body { padding: 20px; }
+  .t-date { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7.5v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+</svg>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#home" aria-label="Prince Gupta, home">
+      <span class="brand-mark">PG</span><span class="brand-name">Prince Gupta</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#achievements">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="tool" id="fxToggle" type="button" aria-pressed="true" title="Toggle background animation">
+        <span class="full">Theme FX:</span><span class="short">FX</span> <span id="fxLabel">Network</span>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme">&#9728;</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HOME ================= -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="role-line">MBA Finance candidate at Lovely Professional University</p>
+      <h1 class="name">Prince Gupta</h1>
+      <p class="tagline">Building smart, data-driven solutions that turn ideas into impact.</p>
+      <p class="focus">Financial analysis, investment management and financial services</p>
+      <p class="intro">I am an MBA candidate and finance-focused professional with hands-on experience in financial operations, corporate financial research, client advisory, and brand-led business strategy. This portfolio highlights my work across financial reporting, cost-of-capital analysis, and revenue-generating live projects that turn data, research, and technology into measurable results.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Explore Projects</a>
+        <a class="btn" href="#contact">Let's Connect</a>
+        <!-- Put your CV PDF in the same folder as index.html and keep this file name (or change it here). -->
+        <a class="btn ghost" href="Prince_Gupta_CV.pdf" target="_blank" rel="noopener">Download / View CV</a>
+      </div>
+    </div>
+
+    <aside class="ledger" aria-label="Profile at a glance">
+      <div class="ledger-head">
+        <div class="avatar">
+          PG
+          <!-- Optional: add images/profile.jpg. If the file is missing, the PG monogram stays. -->
+          <img src="images/profile.jpg" alt="Prince Gupta" onerror="this.remove()">
+        </div>
+        <div>
+          <p class="ledger-title">Profile at a glance</p>
+          <p class="ledger-sub">Prince Gupta, MBA Finance</p>
+        </div>
+      </div>
+      <table>
+        <caption class="sr">Summary of research, project results and credentials</caption>
+        <thead><tr><th scope="col">Particulars</th><th scope="col">Figure</th></tr></thead>
+        <tbody>
+          <tr><td>Peer-reviewed papers published</td><td><span data-count="2">2</span></td></tr>
+          <tr><td>Live sales against target</td><td><span data-count="140" data-suffix="%">140%</span></td></tr>
+          <tr><td>Client base growth from ITR filing</td><td><span data-count="20" data-suffix="%">20%</span></td></tr>
+          <tr><td>Certificates earned</td><td><span data-count="9">9</span></td></tr>
+          <tr><td>BBA (IT) score</td><td><span data-count="75.7" data-decimals="2" data-suffix="%">75.70%</span></td></tr>
+        </tbody>
+        <tfoot><tr><td>Currently</td><td>MBA Finance, LPU</td></tr></tfoot>
+      </table>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="sec-head">
+      <h2>About me</h2>
+      <p class="sec-sub">My professional background, what I focus on, and how I work with data.</p>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <p>I am an MBA candidate at Lovely Professional University specializing in finance, with hands-on industry exposure from Bajaj Capital Insurance Ltd. and Elepeia Pvt Ltd. My work and academic focus center on turning financial data into clear decisions across financial analysis, investment management, and financial services.</p>
+        <p>Through practical experience and continuous coursework, I build strong foundations in valuation, risk awareness, and business analysis while following market trends closely. I aim to contribute structured analytical thinking, adaptability, and collaborative execution to finance and advisory teams.</p>
+      </div>
+      <div class="pillars">
+        <div class="card pillar"><h3>Financial Analysis</h3><p>Cost of capital, P&amp;L and balance sheet evaluation, reporting.</p></div>
+        <div class="card pillar"><h3>Investment Management</h3><p>Valuation frameworks, capital markets, market trend analysis.</p></div>
+        <div class="card pillar"><h3>Risk &amp; Valuation</h3><p>Risk awareness, financial modeling, analytical precision.</p></div>
+        <div class="card pillar"><h3>Financial Services &amp; Advisory</h3><p>Client relationship management, insurance advisory, execution.</p></div>
+      </div>
+    </div>
+
+    <h3 class="sub-title">Academic journey</h3>
+    <p class="sub-lead">Business administration, IT and finance.</p>
+    <div class="timeline">
+      <article class="card t-item">
+        <div class="t-head"><h3>Master of Business Administration (Finance)</h3><span class="t-date">Aug 2026 to present</span></div>
+        <p class="t-org">Lovely Professional University, Phagwara, Punjab</p>
+        <span class="badge">Pursuing</span>
+      </article>
+      <article class="card t-item">
+        <div class="t-head"><h3>Bachelor of Business Administration (IT)</h3><span class="t-date">Aug 2021 to Apr 2024</span></div>
+        <p class="t-org">Lovely Professional University, Phagwara, Punjab</p>
+        <span class="badge num">75.70%</span>
+      </article>
+      <article class="card t-item">
+        <div class="t-head"><h3>Intermediate</h3><span class="t-date">Jul 2019 to May 2020</span></div>
+        <p class="t-org">NavJeevan Mission School, Kushinagar, Uttar Pradesh</p>
+        <span class="badge num">69%</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Work experience and internships</h2>
+      <p class="sec-sub">Hands-on exposure across financial services, operations and accounting.</p>
+    </div>
+
+    <div class="timeline">
+      <article class="card t-item">
+        <div class="t-head"><h3>Senior Client Relationship Officer</h3><span class="t-date">Oct 2024 to Jul 2025</span></div>
+        <p class="t-org">Bajaj Capital Insurance Ltd., Kushinagar, Uttar Pradesh</p>
+        <span class="badge">Work experience</span>
+        <ul class="points">
+          <li>Spearheaded end-to-end insurance sales by identifying client needs, recommending tailored insurance products, generating leads, and achieving sales targets through upselling and new client acquisition.</li>
+          <li>Built and maintained long-term client relationships, managing consultation to policy closure and post-sales support.</li>
+        </ul>
+        <ul class="tags"><li>Sales &amp; Negotiation</li><li>CRM</li><li>Lead Generation</li><li>Insurance Product Knowledge</li></ul>
+      </article>
+
+      <article class="card t-item">
+        <div class="t-head"><h3>Finance Associate Intern</h3><span class="t-date">Aug 2025 to Jul 2026</span></div>
+        <p class="t-org">Elepeia Pvt. Ltd., Patna, Bihar</p>
+        <span class="badge">Internship</span>
+        <ul class="points">
+          <li>Coordinated day-to-day financial operations and executed core processes to support organizational objectives.</li>
+          <li>Maintained strict data accuracy across financial records, documentation, and reporting.</li>
+        </ul>
+        <ul class="tags"><li>Financial Operations</li><li>Financial Reporting &amp; Analysis</li><li>Data Accuracy</li><li>Record-Keeping</li></ul>
+      </article>
+
+      <article class="card t-item">
+        <div class="t-head"><h3>Accounting Support Intern</h3><span class="t-date">Jun 2023 to Aug 2023</span></div>
+        <p class="t-org">S K Srivastava &amp; Associates, Gorakhpur, Uttar Pradesh</p>
+        <span class="badge">Internship</span>
+        <ul class="points">
+          <li>Acquired new clients for Income Tax Return (ITR) filing through targeted WhatsApp campaigns and referral networks, expanding the client base by 20%.</li>
+          <li>Recorded financial transactions in Tally and prepared P&amp;L statements and balance sheets with 100% data accuracy.</li>
+        </ul>
+        <ul class="tags"><li>Tally</li><li>Excel</li><li>Client Acquisition</li><li>Bank Reconciliation</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Skills and expertise</h2>
+      <p class="sec-sub">Open a category to see the tools and proficiencies in it.</p>
+    </div>
+
+    <div class="skills">
+      <details class="skill" name="skills" open>
+        <summary>BI &amp; Visualization<span class="lead"></span><span class="s-count">5 skills</span><span class="chev"></span></summary>
+        <div class="s-body">
+          <p>Interactive executive reporting, KPI dashboards, and visual data storytelling.</p>
+          <ul class="tags"><li>MS Power BI</li><li>Tableau</li><li>MS Excel (Advanced &amp; Dashboards)</li><li>Google Analytics</li><li>Financial Dashboards</li></ul>
+        </div>
+      </details>
+      <details class="skill" name="skills">
+        <summary>Financial &amp; Accounting<span class="lead"></span><span class="s-count">6 skills</span><span class="chev"></span></summary>
+        <div class="s-body">
+          <p>Corporate finance valuation, statutory statements, and reconciliation accuracy.</p>
+          <ul class="tags"><li>Financial Modeling &amp; Valuation</li><li>Cost of Capital Analysis</li><li>Tally</li><li>P&amp;L &amp; Balance Sheets</li><li>Bank Reconciliation</li><li>ITR Filing</li></ul>
+        </div>
+      </details>
+      <details class="skill" name="skills">
+        <summary>Tech &amp; Analytics<span class="lead"></span><span class="s-count">6 skills</span><span class="chev"></span></summary>
+        <div class="s-body">
+          <p>Data analysis scripting, generative AI workflows, and cybersecurity awareness.</p>
+          <ul class="tags"><li>Python</li><li>Data Analytics</li><li>Prompt Engineering</li><li>AI for Productivity</li><li>AI Powered Cybersecurity</li><li>MS Office Suite</li></ul>
+        </div>
+      </details>
+      <details class="skill" name="skills">
+        <summary>Sales &amp; Advisory<span class="lead"></span><span class="s-count">5 skills</span><span class="chev"></span></summary>
+        <div class="s-body">
+          <p>End-to-end client relationship management and tailored financial advisory.</p>
+          <ul class="tags"><li>Client Relationship Management (CRM)</li><li>Sales &amp; Negotiation</li><li>Lead Generation</li><li>Insurance Product Advisory</li><li>Digital Marketing</li></ul>
+        </div>
+      </details>
+      <details class="skill" name="skills">
+        <summary>Power Skills<span class="lead"></span><span class="s-count">5 skills</span><span class="chev"></span></summary>
+        <div class="s-body">
+          <p>Collaborative execution, leadership, and structured communication.</p>
+          <ul class="tags"><li>Leadership</li><li>Strategic Communication</li><li>Time Management</li><li>Teamwork</li><li>Adaptability</li></ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Featured projects</h2>
+      <p class="sec-sub">Live commercial ventures, corporate finance valuation, industrial operations and consumer research.</p>
+    </div>
+
+    <div class="projects">
+      <article class="card project">
+        <div class="p-top">
+          <span class="badge">Live sales</span>
+          <p class="p-metric num">&#8377;20,000</p>
+          <p class="p-label">140% of the revenue target, 4-member team</p>
+        </div>
+        <h3>Brand The Unbranded: "Earth&amp;Heaven"</h3>
+        <p class="p-meta">Team Lead, LPU, Aug 2026 to Oct 2026</p>
+        <ul class="points">
+          <li>Led a 4-member team to generate INR 20,000 in live sales (140% of revenue target) via packaging design, brand identity, and pitch execution.</li>
+          <li>Closed deals through direct selling and digital marketing across Instagram, LinkedIn, and WhatsApp.</li>
+        </ul>
+        <ul class="tags"><li>Brand Identity</li><li>Packaging Design</li><li>Direct Selling</li><li>Instagram</li><li>LinkedIn</li><li>WhatsApp</li></ul>
+      </article>
+
+      <article class="card project">
+        <div class="p-top">
+          <span class="badge">WACC and valuation study</span>
+          <p class="p-metric">WACC</p>
+          <p class="p-label">Cost of equity (CAPM), after-tax cost of debt, capital structure weights</p>
+        </div>
+        <h3>Estimating Cost of Capital: Listed Indian Tyre Manufacturer</h3>
+        <p class="p-meta">Corporate finance, LPU, Aug 2026 to Oct 2026</p>
+        <ul class="points">
+          <li>Conducted corporate financial research applying WACC and cost of debt/equity techniques to evaluate a listed Indian tyre manufacturer.</li>
+          <li>Published peer-reviewed findings in IJSREM (Volume 10, Issue 10, October 2026).</li>
+        </ul>
+        <ul class="tags"><li>WACC</li><li>Cost of Equity/Debt</li><li>Valuation</li><li>MS Excel</li><li>Corporate Finance</li></ul>
+      </article>
+
+      <article class="card project">
+        <div class="p-top">
+          <span class="badge">Industrial operations</span>
+          <p class="p-metric">OPRM639</p>
+          <p class="p-label">Akal Industry: operations and workflow study, with a full report and executive presentation</p>
+        </div>
+        <h3>Akal Industry Live Project</h3>
+        <p class="p-meta">Group live project, OPRM639, LPU, Phagwara</p>
+        <ul class="points">
+          <li>Group live project on operations at Akal Industry, evaluating end-to-end operational workflows and plant efficiency.</li>
+          <li>Delivered a comprehensive operational analysis report and executive presentation with actionable recommendations.</li>
+        </ul>
+        <ul class="tags"><li>Operations Analysis</li><li>Process Mapping</li><li>Field Study</li><li>Report Writing</li><li>Presentation</li></ul>
+      </article>
+
+      <article class="card project">
+        <div class="p-top">
+          <span class="badge">Consumer behaviour study</span>
+          <p class="p-metric">Influence to purchase</p>
+          <p class="p-label">IJSREM Vol 08, Issue 05, May 2024, ISSN 2582-3930</p>
+        </div>
+        <h3>Influencer Marketing in the Digital Age</h3>
+        <p class="p-meta">Published research, DOI 10.55041/IJSREM33605</p>
+        <ul class="points">
+          <li>Research study analyzing how social media influencers shape modern consumer behavior and purchasing decisions.</li>
+          <li>Peer-reviewed publication indexed under DOI 10.55041/IJSREM33605, ISSN 2582-3930.</li>
+        </ul>
+        <ul class="tags"><li>Consumer Behaviour</li><li>Digital Marketing</li><li>Market Research</li><li>Academic Writing</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section class="section" id="research">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Research and publications</h2>
+      <p class="sec-sub">Peer-reviewed IJSREM publications with certificates of publication.</p>
+    </div>
+
+    <div class="pubs">
+      <article class="card pub">
+        <!-- Save the certificate image as images/ijsrem-cost-of-capital.jpg -->
+        <button class="cert-thumb" type="button" data-cert="ijsrem-cost" aria-label="View full certificate: Estimating the Cost of Capital of a Listed Indian Tyre Manufacturer">
+          <img src="images/ijsrem-cost-of-capital.jpg" alt="IJSREM certificate of publication for the cost of capital paper" onerror="this.parentNode.classList.add('is-missing');this.remove()">
+        </button>
+        <div class="pub-body">
+          <div class="pub-top"><span class="badge">IJSREM, Vol. 10, Issue 10</span><span class="t-date">Oct 2026</span></div>
+          <h3>Estimating the Cost of Capital of a Listed Indian Tyre Manufacturer</h3>
+          <p class="by">Prince Gupta, Lovely Professional University</p>
+          <p class="abs"><strong>Abstract:</strong> Evaluates the Weighted Average Cost of Capital (WACC), CAPM cost of equity, and after-tax cost of debt of a listed Indian tyre manufacturer.</p>
+          <ul class="pub-meta">
+            <li><b>ISSN</b> 2582-3930</li>
+            <li><b>IF</b> 8.659</li>
+            <li><b>DOI</b> <a href="https://doi.org/10.55041/IJSREM67975" target="_blank" rel="noopener noreferrer">10.55041/IJSREM67975</a></li>
+            <li>Open access, CC BY 4.0</li>
+          </ul>
+          <button class="btn small" type="button" data-cert="ijsrem-cost">View full certificate</button>
+        </div>
+      </article>
+
+      <article class="card pub">
+        <!-- Save the certificate image as images/ijsrem-influencer-marketing.jpg -->
+        <button class="cert-thumb" type="button" data-cert="ijsrem-influencer" aria-label="View full certificate: Influencer Marketing in the Digital Age">
+          <img src="images/ijsrem-influencer-marketing.jpg" alt="IJSREM certificate of publication for the influencer marketing paper" onerror="this.parentNode.classList.add('is-missing');this.remove()">
+        </button>
+        <div class="pub-body">
+          <div class="pub-top"><span class="badge">IJSREM, Vol. 08, Issue 05</span><span class="t-date">May 2024</span></div>
+          <h3>Influencer Marketing in the Digital Age: Exploring the Influence of Social Media Influencers on Consumer Behaviour</h3>
+          <p class="by">Prince Gupta</p>
+          <p class="abs"><strong>Abstract:</strong> Explores how social media influencers shape consumer behaviour, brand trust, and digital purchasing decisions.</p>
+          <ul class="pub-meta">
+            <li><b>ISSN</b> 2582-3930</li>
+            <li><b>IF</b> 8.448</li>
+            <li><b>DOI</b> <a href="https://doi.org/10.55041/IJSREM33605" target="_blank" rel="noopener noreferrer">10.55041/IJSREM33605</a></li>
+          </ul>
+          <button class="btn small" type="button" data-cert="ijsrem-influencer">View full certificate</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS & CERTIFICATES ================= -->
+<section class="section" id="achievements">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Achievements and certifications</h2>
+      <p class="sec-sub">Commercial milestones, campus leadership, and verified credentials from LinkedIn Learning, EY and IJSREM.</p>
+    </div>
+
+    <div class="ach-grid">
+      <article class="card ach">
+        <h3>Brand The Unbranded: launched the "Earth&amp;Heaven" brand</h3>
+        <p>Generated INR 20,000 in live revenue (140% of target) through branding, packaging design, and multi-channel digital marketing at LPU.</p>
+        <span class="t-date">Aug to Oct 2026</span>
+      </article>
+      <article class="card ach">
+        <h3>Chief Finance Officer, Operations &amp; IT Club, LPU</h3>
+        <p>Led club financial planning, budgeting, and resource allocation at Mittal School of Business.</p>
+        <span class="t-date">Aug 2023 to May 2024</span>
+      </article>
+      <article class="card ach">
+        <h3>Event Organizer, IT Club, LPU</h3>
+        <p>Organized and coordinated campus technical and management events.</p>
+        <span class="t-date">Aug 2023 to May 2024</span>
+      </article>
+      <article class="card ach">
+        <h3>Dual peer-reviewed author, IJSREM</h3>
+        <p>Published two peer-reviewed research papers in IJSREM (ISSN 2582-3930).</p>
+        <span class="t-date">2024 and 2026</span>
+      </article>
+    </div>
+
+    <div class="gallery-head">
+      <h3>Certificate gallery</h3>
+      <div class="filters" id="filters" role="group" aria-label="Filter certificates by issuer"></div>
+    </div>
+    <div class="certs" id="certs"></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact">
+      <h2>Let's build something together</h2>
+      <p>I'm open to finance, investment analysis, advisory roles, and research collaborations. Reach out directly through any channel below.</p>
+      <div class="links">
+        <a class="link-card" href="tel:+919554990633"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Phone</small><span>+91-9554990633</span></div></a>
+        <a class="link-card" href="mailto:pgprince2sky@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><span>pgprince2sky@gmail.com</span></div></a>
+        <a class="link-card" href="https://www.linkedin.com/in/princegupta10" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-linkedin"/></svg><div><small>LinkedIn</small><span>linkedin.com/in/princegupta10</span></div></a>
+        <a class="link-card" href="https://github.com/princegupta10" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-github"/></svg><div><small>GitHub</small><span>github.com/princegupta10</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <span>&copy; 2026 <strong>Prince Gupta</strong>. Built for GitHub Pages.</span>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<!-- Certificate modal -->
+<dialog class="modal" id="certModal" aria-labelledby="mTitle">
+  <button class="modal-close" type="button" id="mClose" aria-label="Close">&times;</button>
+  <div class="modal-img" id="mImg"></div>
+  <div class="modal-body">
+    <p class="m-issuer" id="mIssuer"></p>
+    <h3 id="mTitle"></h3>
+    <p class="m-date" id="mDate"></p>
+    <p id="mMeta"></p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function save(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  /* ---------- Network background ---------- */
+  var FX = (function () {
+    var canvas = document.getElementById('fx');
+    var ctx = canvas.getContext('2d');
+    var w = 0, h = 0, pts = [], raf = 0, running = false, enabled = true;
+    var rgb = '95,211,176';
+    var mouse = { x: -9999, y: -9999 };
+
+    function readColor() {
+      var v = getComputedStyle(root).getPropertyValue('--fx').replace(/\s/g, '');
+      if (v) rgb = v;
+    }
+    function resize() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(80, Math.round(w * h / 18000));
+      pts = [];
+      for (var i = 0; i < n; i++) {
+        pts.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3 });
+      }
+      if (enabled && !running) draw(false);
+    }
+    function draw(step) {
+      ctx.clearRect(0, 0, w, h);
+      var max = 130, i, j, p, q, dx, dy, d;
+      for (i = 0; i < pts.length; i++) {
+        p = pts[i];
+        if (step) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+        }
+        ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 6.2832);
+        ctx.fillStyle = 'rgba(' + rgb + ',.55)'; ctx.fill();
+        for (j = i + 1; j < pts.length; j++) {
+          q = pts[j]; dx = p.x - q.x; dy = p.y - q.y; d = dx * dx + dy * dy;
+          if (d < max * max) {
+            ctx.strokeStyle = 'rgba(' + rgb + ',' + (0.2 * (1 - Math.sqrt(d) / max)).toFixed(3) + ')';
+            ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
+        dx = p.x - mouse.x; dy = p.y - mouse.y; d = dx * dx + dy * dy;
+        if (d < 160 * 160) {
+          ctx.strokeStyle = 'rgba(' + rgb + ',' + (0.3 * (1 - Math.sqrt(d) / 160)).toFixed(3) + ')';
+          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
+        }
+      }
+    }
+    function loop() { draw(true); raf = requestAnimationFrame(loop); }
+    function start() { if (running || reduce || !enabled) return; running = true; raf = requestAnimationFrame(loop); }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+
+    window.addEventListener('resize', resize);
+    window.addEventListener('mousemove', function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+    document.addEventListener('mouseleave', function () { mouse.x = mouse.y = -9999; });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+
+    return {
+      setEnabled: function (on) {
+        enabled = on;
+        canvas.style.display = on ? 'block' : 'none';
+        if (on) { readColor(); resize(); start(); } else { stop(); }
+      },
+      refreshColor: function () { readColor(); if (enabled && !running) draw(false); }
+    };
+  })();
+
+  var fxBtn = document.getElementById('fxToggle');
+  var fxLabel = document.getElementById('fxLabel');
+  function setFx(on) {
+    fxBtn.setAttribute('aria-pressed', String(on));
+    fxLabel.textContent = on ? 'Network' : 'Off';
+    FX.setEnabled(on);
+  }
+  fxBtn.addEventListener('click', function () {
+    var on = fxBtn.getAttribute('aria-pressed') !== 'true';
+    save('pg-fx', on ? 'on' : 'off');
+    setFx(on);
+  });
+  setFx(load('pg-fx') !== 'off');
+
+  /* ---------- Theme ---------- */
+  var themeBtn = document.getElementById('themeToggle');
+  var metaTheme = document.querySelector('meta[name="theme-color"]');
+  function applyThemeUi() {
+    var t = root.getAttribute('data-theme');
+    themeBtn.innerHTML = t === 'dark' ? '&#9728;' : '&#9790;';
+    themeBtn.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+    if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#0b1315' : '#f2f6f4');
+    FX.refreshColor();
+  }
+  themeBtn.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    save('pg-theme', next);
+    applyThemeUi();
+  });
+  applyThemeUi();
+
+  /* ---------- Mobile menu ---------- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  function closeMenu() { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Open menu'); }
+  burger.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+  /* ---------- Active section in nav ---------- */
+  var links = [].slice.call(menu.querySelectorAll('a'));
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(function (a) {
+      var s = document.querySelector(a.getAttribute('href'));
+      if (s) spy.observe(s);
+    });
+  }
+
+  /* ---------- Counters in the profile ledger ---------- */
+  function format(el, val) {
+    var dec = parseInt(el.dataset.decimals || '0', 10);
+    el.textContent = val.toFixed(dec) + (el.dataset.suffix || '');
+  }
+  function runCounter(el) {
+    var target = parseFloat(el.dataset.count);
+    if (reduce) { format(el, target); return; }
+    var t0 = null, dur = 1100;
+    function tick(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      format(el, target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    format(el, 0);
+    requestAnimationFrame(tick);
+  }
+  var counters = [].slice.call(document.querySelectorAll('[data-count]'));
+  if ('IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { runCounter(en.target); co.unobserve(en.target); }
+      });
+    }, { threshold: .6 });
+    counters.forEach(function (c) { co.observe(c); });
+  }
+
+  /* ---------- Certificates ---------- */
+  var CERTS = [
+    { id: 'tableau', group: 'LinkedIn Learning', title: 'Tableau for Data Visualization', date: 'Dec 04, 2026', meta: '9h 14m. Tableau, Dashboards, Data Analysis' },
+    { id: 'excel-analytics', group: 'LinkedIn Learning', title: 'Excel for Data Analytics', date: 'Dec 04, 2026', meta: '9h 29m. Data Analytics, Microsoft Excel' },
+    { id: 'ey-prompt', group: 'EY', title: 'Prompt Engineering for Study and Work eLearning program', date: 'Oct to Nov 2026', meta: 'Ernst & Young Associates LLP' },
+    { id: 'ey-cyber', group: 'EY', title: 'AI Powered Cybersecurity eLearning program', date: 'Oct 14, 2026', meta: '2 hours. Cert No: Q1GFX657YIZ1H' },
+    { id: 'excel-dash', group: 'LinkedIn Learning', title: 'Excel: Dashboards for Beginners', date: 'Oct 13, 2026', meta: '54m. Excel Dashboards, Microsoft Excel' },
+    { id: 'ey-creativity', group: 'EY', title: 'AI Creativity eLearning program', date: 'Oct 02, 2026', meta: 'Cert No: C9D21G7UH8GGB' },
+    { id: 'ey-productivity', group: 'EY', title: 'AI for Productivity eLearning program', date: 'Sep to Oct 2026', meta: 'Ernst & Young Associates LLP' },
+    { id: 'ijsrem-cost', group: 'IJSREM', title: 'Publication Certificate: Estimating the Cost of Capital of a Listed Indian Tyre Manufacturer', date: 'Oct 2026', meta: 'DOI: 10.55041/IJSREM67975. IF: 8.659', img: 'images/ijsrem-cost-of-capital.jpg' },
+    { id: 'ijsrem-influencer', group: 'IJSREM', title: 'Publication Certificate: Influencer Marketing in the Digital Age', date: 'May 2024', meta: 'DOI: 10.55041/IJSREM33605. IF: 8.448', img: 'images/ijsrem-influencer-marketing.jpg' }
+  ];
+  var GROUPS = ['All', 'LinkedIn Learning', 'EY', 'IJSREM'];
+  var filtersEl = document.getElementById('filters');
+  var gridEl = document.getElementById('certs');
+  var current = 'All';
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  function renderFilters() {
+    filtersEl.innerHTML = '';
+    GROUPS.forEach(function (g) {
+      var count = g === 'All' ? CERTS.length : CERTS.filter(function (c) { return c.group === g; }).length;
+      var b = el('button', 'chip', g + ' (' + count + ')');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(g === current));
+      b.addEventListener('click', function () { current = g; renderFilters(); renderGrid(); });
+      filtersEl.appendChild(b);
+    });
+  }
+  function renderGrid() {
+    gridEl.innerHTML = '';
+    CERTS.filter(function (c) { return current === 'All' || c.group === current; }).forEach(function (c) {
+      var b = el('button', 'card cert');
+      b.type = 'button';
+      b.appendChild(el('span', 'issuer', c.group));
+      b.appendChild(el('h4', '', c.title));
+      b.appendChild(el('span', 'c-meta', c.meta));
+      b.appendChild(el('span', 'c-date', c.date));
+      b.addEventListener('click', function () { openCert(c.id); });
+      gridEl.appendChild(b);
+    });
+  }
+
+  var dlg = document.getElementById('certModal');
+  var mImg = document.getElementById('mImg');
+  function openCert(id) {
+    var c = CERTS.filter(function (x) { return x.id === id; })[0];
+    if (!c) return;
+    document.getElementById('mIssuer').textContent = c.group;
+    document.getElementById('mTitle').textContent = c.title;
+    document.getElementById('mDate').textContent = c.date;
+    document.getElementById('mMeta').textContent = c.meta;
+    mImg.innerHTML = '';
+    if (c.img) {
+      var im = new Image();
+      im.alt = 'Certificate: ' + c.title;
+      im.onerror = function () { mImg.innerHTML = ''; mImg.appendChild(el('div', 'placeholder', 'Certificate image not found. Add it to the images folder.')); };
+      im.src = c.img;
+      mImg.appendChild(im);
+      mImg.hidden = false;
+    } else {
+      mImg.hidden = true;
+    }
+    if (typeof dlg.showModal === 'function') dlg.showModal();
+  }
+  document.getElementById('mClose').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  [].forEach.call(document.querySelectorAll('[data-cert]'), function (b) {
+    b.addEventListener('click', function () { openCert(b.getAttribute('data-cert')); });
+  });
+
+  renderFilters();
+  renderGrid();
+})();
+</script>
+</body>
+</html>
